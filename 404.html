@@ -73,9 +73,12 @@ footer h2{color:#fff;font-size:clamp(32px,4.5vw,54px)}
 .cta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
 .btn{background:var(--red);color:#fff;text-decoration:none;font-weight:600;padding:14px 26px}
 .btn:hover,nav a.btn:hover{background:var(--ink);color:#fff}
-dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px;margin:clamp(36px,5vw,72px) 0}
-dt{font-size:14px;color:#c6d0f5}dd{margin:4px 0 0;font-weight:500}
-dd a{text-decoration:none}dd a:hover{text-decoration:underline}
+.links{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:20px 32px;margin:clamp(36px,5vw,72px) 0}
+.links a{display:flex;align-items:center;gap:14px;min-height:44px;font-weight:500;line-height:1.45;text-decoration:none}
+.links a:hover{text-decoration:underline;text-underline-offset:4px}
+.links svg{flex:none;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:1080px){.links{grid-template-columns:repeat(2,auto);justify-content:start;gap:16px 64px}}
+@media(max-width:560px){.links{grid-template-columns:minmax(0,1fr)}}
 footer :focus-visible{outline-color:#fff}
 nav a.btn,.btn{color:#fff}header .btn{padding:8px 20px;font-size:16px}
 nav a.btn{padding:14px 26px}
@@ -145,13 +148,8 @@ textarea{resize:vertical}form .btn{border:0;justify-self:start}
     <button class="btn">Send message</button>
   </form>
   </div>
-  <dl>
-    <div><dt>Call or text</dt><dd><a href="tel:+14436483718">(443) 648-3718</a></dd></div>
-    <div><dt>Email</dt><dd><a href="mailto:tosin@petermaks.com">tosin@petermaks.com</a></dd></div>
-    <div><dt>Studio</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=107+Mountain+Rd+Suite+F%26G+Pasadena+MD">107 Mountain Rd, Suite F&amp;G<br>Pasadena, MD</a></dd></div>
-    <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/petermaksmedia/">@petermaksmedia</a></dd></div>
-  </dl>
-  <small>© 2026 Peter Maks Media</small>
+  <ul class="links"><li><a href="tel:+14436483718"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span><span class="sr">Call or text: </span>(443) 648-3718</span></a></li><li><a href="mailto:tosin@petermaks.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><span class="sr">Email: </span>tosin@petermaks.com</span></a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=107+Mountain+Rd+Suite+F%26G+Pasadena+MD"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg><span><span class="sr">Studio: </span>107 Mountain Rd, Suite F&amp;G<br>Pasadena, MD</span></a></li><li><a href="https://www.instagram.com/petermaksmedia/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.500 6.500v.01"/></svg><span><span class="sr">Instagram: </span>@petermaksmedia</span></a></li></ul>
+  <small>© 2027 Peter Maks Media</small>
 </footer>
 <script>{const m=document.querySelector('.menu'),n=document.getElementById('nav'),set=o=>{m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu';n.classList.toggle('open',o)};m.onclick=()=>set(m.textContent==='Menu');n.onclick=()=>set(false);addEventListener('keydown',e=>{if(e.key==='Escape'&&m.textContent==='Close'){set(false);m.focus()}})}</script>
 </body>
